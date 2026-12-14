@@ -1,0 +1,5 @@
+bill_number,project_title,category,allocated_amount,actual_spend,expected_end_date,actual_end_date,status,constituency_name,state,mp_name,vendor_name,vendor_gst,vendor_state
+BILL-3001,Public Library Reading Room,Education,1000000,980000,2026-09-15,2026-09-12,COMPLETED,Varanasi,Uttar Pradesh,Narendra Modi,Ganga Civil Works,09AABCG5678K1Z2,Uttar Pradesh
+,Missing Bill Number Project,Education,500000,450000,2026-09-15,2026-09-12,COMPLETED,Varanasi,Uttar Pradesh,Narendra Modi,Ganga Civil Works,09AABCG5678K1Z2,Uttar Pradesh
+BILL-3002,Negative Spend Bad Row,Roads,500000,-12000,2026-09-15,2026-09-12,COMPLETED,Pune,Maharashtra,Murlidhar Mohol,Apex Infra Builders,27AABCA1234F1Z5,Maharashtra
+BILL-3003,Bad Date Format Row,Water,500000,490000,15-09-2026,,IN_PROGRESS,Pune,Maharashtra,Murlidhar Mohol,Apex Infra Builders,27AABCA1234F1Z5,Maharashtra

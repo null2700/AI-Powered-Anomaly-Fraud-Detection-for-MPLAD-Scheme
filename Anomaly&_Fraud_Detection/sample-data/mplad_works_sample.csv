@@ -1,0 +1,9 @@
+bill_number,project_title,category,allocated_amount,actual_spend,expected_end_date,actual_end_date,status,constituency_name,state,mp_name,vendor_name,vendor_gst,vendor_state
+BILL-2001,Community Health Center Upgrade,Healthcare,1500000,1475000,2026-08-15,2026-08-10,COMPLETED,Pune,Maharashtra,Murlidhar Mohol,Apex Infra Builders,27AABCA1234F1Z5,Maharashtra
+BILL-2002,Drinking Water Borewell & Tank,Water,600000,590000,2026-09-01,2026-08-29,COMPLETED,Bengaluru South,Karnataka,Tejasvi Surya,Deccan Solar Solutions,29AABCD4321P1Z1,Karnataka
+BILL-2003,Rural Culvert & Drain Repair,Roads,900000,1720000,2026-05-01,2026-09-20,DELAYED,Jaipur Rural,Rajasthan,Rao Rajendra Singh,Rapid Road Contractors,08AABCR9999M1Z9,Rajasthan
+BILL-2001,Duplicate Claim Health Center,Healthcare,1500000,1500000,2026-08-15,2026-08-16,COMPLETED,Pune,Maharashtra,Murlidhar Mohol,Apex Infra Builders,27AABCA1234F1Z5,Maharashtra
+BILL-2004,Ward 12 Pavement Concrete,Roads,700000,695000,2026-10-01,2026-10-02,COMPLETED,Jaipur Rural,Rajasthan,Rao Rajendra Singh,Rapid Road Contractors,08AABCR9999M1Z9,Rajasthan
+BILL-2005,Bus Shelter Steel Roofing,Transport,500000,490000,2026-10-10,2026-10-12,COMPLETED,Jaipur Rural,Rajasthan,Rao Rajendra Singh,Rapid Road Contractors,08AABCR9999M1Z9,Rajasthan
+BILL-2006,Panchayat Bhavan Boundary Wall,Buildings,450000,445000,2026-10-15,2026-10-14,COMPLETED,Jaipur Rural,Rajasthan,Rao Rajendra Singh,Rapid Road Contractors,08AABCR9999M1Z9,Rajasthan
+BILL-2007,Anganwadi Play Area,Education,400000,398000,2026-10-20,2026-10-19,COMPLETED,Jaipur Rural,Rajasthan,Rao Rajendra Singh,Rapid Road Contractors,08AABCR9999M1Z9,Rajasthan
